@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse teaching jobs in Tamil Nadu - Find your perfect teaching position with EduHire">
+    <meta name="keywords" content="teaching jobs, teacher vacancies, education jobs Tamil Nadu, school jobs">
+    <meta name="author" content="EduHire">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Teaching Jobs in Tamil Nadu - EduHire">
+    <meta property="og:description" content="Browse hundreds of teaching jobs across Tamil Nadu. Find your perfect teaching position today.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eduhire.com/jobs.html">
+    <meta property="og:image" content="https://eduhire.com/images/jobs-og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Teaching Jobs in Tamil Nadu - EduHire">
+    <meta name="twitter:description" content="Browse hundreds of teaching jobs across Tamil Nadu">
+    <meta name="twitter:image" content="https://eduhire.com/images/jobs-twitter-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css"> 
+    <title>Teaching Jobs in Tamil Nadu - EduHire</title>
+
+</head>
+<body>
+
+    <!-- Header -->
+    <div data-include="partials/header.html"></div>
+
+    <main id="main-content" tabindex="-1">
+        <!-- Page Header -->
+            <section class="page-header">
+                <div class="container">
+                    <div class="page-header__content">
+                        <h1 class="page-header__title">Find Teaching Jobs</h1>
+                        <p class="page-header__subtitle">Discover your next teaching opportunity across Tamil Nadu</p>
+                        
+                        <!-- Search Bar -->
+                        <div class="search-bar">
+                            <form class="search-bar__form" id="search-form">
+                                <div class="search-bar__input-group">
+                                    <svg class="search-bar__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <input type="text" id="search-input" class="search-bar__input" placeholder="Search by job title, subject, or school..." aria-label="Search jobs">
+                                    <button type="submit" class="btn btn--primary search-bar__button">Search</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Jobs Section -->
+            <section class="section section--light">
+                <div class="container">
+                    <div class="jobs-layout">
+                        <!-- Filters Sidebar -->
+                        <aside class="jobs-filters" id="jobs-filters">
+                            <div class="jobs-filters__header">
+                                <h3 class="jobs-filters__title">Filters</h3>
+                                <button type="button" class="jobs-filters__clear" id="clear-filters">Clear All</button>
+                            </div>
+                            
+                            <form class="jobs-filters__form" id="job-filters">
+                                <!-- Location Filter -->
+                                <div class="filter-group">
+                                    <label for="filter-location" class="filter-group__label">Location</label>
+                                    <select id="filter-location" name="location" class="filter-group__select">
+                                        <option value="">All Locations</option>
+                                        <option value="Coimbatore">Coimbatore</option>
+                                        <option value="Chennai">Chennai</option>
+                                        <option value="Madurai">Madurai</option>
+                                        <option value="Trichy">Trichy</option>
+                                        <option value="Salem">Salem</option>
+                                        <option value="Tirunelveli">Tirunelveli</option>
+                                        <option value="Erode">Erode</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <!-- Job Type Filter -->
+                                <div class="filter-group">
+                                    <label for="filter-type" class="filter-group__label">Job Type</label>
+                                    <select id="filter-type" name="type" class="filter-group__select">
+                                        <option value="">All Types</option>
+                                        <option value="Full-time">Full-time</option>
+                                        <option value="Part-time">Part-time</option>
+                                        <option value="Contract">Contract</option>
+                                        <option value="Temporary">Temporary</option>
+                                    </select>
+                                </div>
+                                
+                                <!-- Subject Filter -->
+                                <div class="filter-group">
+                                    <label for="filter-subject" class="filter-group__label">Subject</label>
+                                    <select id="filter-subject" name="subject" class="filter-group__select">
+                                        <option value="">All Subjects</option>
+                                        <option value="mathematics">Mathematics</option>
+                                        <option value="science">Science</option>
+                                        <option value="english">English</option>
+                                        <option value="computer">Computer Science</option>
+                                        <option value="physical">Physical Education</option>
+                                        <option value="primary">Primary Education</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <!-- Experience Filter -->
+                                <div class="filter-group">
+                                    <label for="filter-experience" class="filter-group__label">Experience</label>
+                                    <select id="filter-experience" name="experience" class="filter-group__select">
+                                        <option value="">Any Experience</option>
+                                        <option value="0-1">0-1 years</option>
+                                        <option value="1-3">1-3 years</option>
+                                        <option value="3-5">3-5 years</option>
+                                        <option value="5+">5+ years</option>
+                                    </select>
+                                </div>
+                                
+                            </form>
+                        </aside>
+                        
+                        <!-- Jobs List -->
+                        <main class="jobs-main">
+                            <div class="jobs-header">
+                                <div class="jobs-header__info">
+                                    <h2 class="jobs-header__title">Available Jobs</h2>
+                                    <p class="jobs-header__count" id="jobs-count">Showing <span id="jobs-total">6</span> of <span id="">6</span> jobs</p>
+                                </div>
+                                <div class="jobs-header__sort">
+                                    <label for="sort-by" class="jobs-header__sort-label">Sort by:</label>
+                                    <select id="sort-by" class="jobs-header__sort-select">
+                                        <option value="newest">Newest First</option>
+                                        <option value="oldest">Oldest First</option>
+                                        <option value="salary-high">Salary: High to Low</option>
+                                        <option value="salary-low">Salary: Low to High</option>
+                                        <option value="relevance">Relevance</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="jobs-list" id="jobs-container">
+                                <!-- Jobs will be populated by JavaScript -->
+                            </div>
+                            
+                            <!-- No Results Message -->
+                            <div class="no-results" id="no-results" style="display: none;">
+                                <div class="no-results__content">
+                                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <h3 class="no-results__title">No jobs found</h3>
+                                    <p class="no-results__message">Try adjusting your filters or search terms to find more jobs.</p>
+                                    <button type="button" class="btn btn--primary" id="reset-filters">Reset Filters</button>
+                                </div>
+                            </div>
+                            
+                            <!-- Pagination -->
+                            <div class="pagination" id="pagination">
+                                <button class="pagination__button pagination__button--prev" id="prev-page" disabled>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Previous
+                                </button>
+                                <div class="pagination__pages" id="pagination-pages">
+                                    <!-- Page numbers will be populated by JavaScript -->
+                                </div>
+                                <button class="pagination__button pagination__button--next" id="next-page">
+                                    Next
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </main>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="section cta-section">
+                <div class="container">
+                    <div class="cta-section__content">
+                        <h2 class="cta-section__title">Can't find what you're looking for?</h2>
+                        <p class="cta-section__description">Create a free teacher profile and get matched with relevant job opportunities</p>
+                        <div class="cta-section__actions">
+                            <a href="#" class="btn btn--primary btn--large">Create Teacher Profile</a>
+                            <a href="index.html#contact" class="btn btn--secondary btn--large">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+    </main>
+   
+    <!-- Footer -->
+    <div data-include="partials/footer.html"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/main.js" defer></script>
+</body>
+</html>

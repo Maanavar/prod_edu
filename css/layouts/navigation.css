@@ -1,0 +1,54 @@
+/* Breadcrumb */
+.breadcrumb { margin-bottom: var(--space-8); }
+
+.breadcrumb__list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  flex-wrap: wrap;
+}
+
+.breadcrumb__item { display: flex; align-items: center; }
+
+.breadcrumb__item:not(:last-child)::after { content: "/"; margin-left: var(--space-2); color: var(--color-gray-400); }
+
+.breadcrumb__link { color: var(--color-text-light); text-decoration: none; transition: var(--transition); }
+
+.breadcrumb__link:hover { color: var(--color-primary); }
+
+.breadcrumb__current { color: var(--color-text); font-weight: var(--font-weight-medium); }
+
+/* Page Header */
+.page-header {
+  padding: var(--space-32) 0 var(--space-20);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.page-header__title { font-size: var(--font-size-5xl); font-weight: var(--font-weight-bold); margin-bottom: var(--space-4); color: var(--color-white); }
+
+.page-header__subtitle { font-size: var(--font-size-xl); opacity: 0.9; margin-bottom: var(--space-8); }
+
+/* Post Job Page Header */
+.page-header--post-job { background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-secondary-light) 100%); }
+
+/* Responsive Navigation */
+@media (max-width: 768px) {
+  .page-header__title { font-size: var(--font-size-4xl); }
+  
+  .page-header__subtitle { font-size: var(--font-size-lg); }
+  
+  .breadcrumb__list { justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .page-header__title { font-size: var(--font-size-3xl); }
+  
+  .page-header__subtitle { font-size: var(--font-size-base); }
+  
+  .breadcrumb__list { font-size: var(--font-size-xs); }
+}

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Post teaching jobs on EduHire - Reach qualified teachers across Tamil Nadu">
+    <meta name="keywords" content="post teaching job, hire teachers, school recruitment Tamil Nadu">
+    <meta name="author" content="EduHire">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Post a Teaching Job - EduHire">
+    <meta property="og:description" content="Reach qualified teachers across Tamil Nadu with EduHire">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eduhire.com/post-job.html">
+    <meta property="og:image" content="https://eduhire.com/images/post-job-og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Post a Teaching Job - EduHire">
+    <meta name="twitter:description" content="Reach qualified teachers across Tamil Nadu">
+    <meta name="twitter:image" content="https://eduhire.com/images/post-job-twitter-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">  
+    <title>Post a Teaching Job - EduHire</title>
+    
+    <style>
+        /* Additional styles for improved layout */
+        .post-job-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+        
+        .post-job-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .sidebar-card {
+            background: var(--color-background);
+            border-radius: var(--radius-lg);
+            padding: var(--space-6);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--color-border);
+            transition: var(--transition);
+        }
+        
+        .sidebar-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .sidebar-card__title {
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: var(--space-4);
+            color: var(--color-text);
+            padding-bottom: var(--space-2);
+            border-bottom: 2px solid var(--color-primary-light);
+        }
+        
+        @media (max-width: 992px) {
+            .post-job-layout {
+                grid-template-columns: 1fr;
+                gap: var(--space-6);
+            }
+            
+            .post-job-sidebar {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div data-include="partials/header.html"></div>
+
+    <main id="main-content" tabindex="-1">
+        <!-- Page Header -->
+        <section class="page-header page-header--post-job">
+            <div class="container">
+                <div class="page-header__content">
+                    <h1 class="page-header__title">Post a Teaching Job</h1>
+                    <p class="page-header__subtitle">Reach qualified teachers across Tamil Nadu with EduHire</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Post Job Section -->
+        <section class="section">
+            <div class="container">
+                <div class="post-job-layout">
+                    <!-- Main Form -->
+                    <main class="post-job-main">
+                        <div class="post-job-card">
+                            <div class="post-job-card__header">
+                                <h2 class="post-job-card__title">Job Details</h2>
+                                <p class="post-job-card__subtitle">Fill in the details about your teaching position</p>
+                            </div>
+                            
+                            <!-- Form Progress Indicator -->
+                            <div class="form-progress">
+                                <div class="progress-step active">
+                                    <div class="progress-step__indicator">1</div>
+                                    <div class="progress-step__label">School Info</div>
+                                </div>
+                                <div class="progress-step">
+                                    <div class="progress-step__indicator">2</div>
+                                    <div class="progress-step__label">Job Details</div>
+                                </div>
+                                <div class="progress-step">
+                                    <div class="progress-step__indicator">3</div>
+                                    <div class="progress-step__label">Description</div>
+                                </div>
+                                <div class="progress-step">
+                                    <div class="progress-step__indicator">4</div>
+                                    <div class="progress-step__label">Contact</div>
+                                </div>
+                            </div>
+                            
+                            <form class="post-job-form" id="post-job-form">
+                                <!-- School Information -->
+                                <fieldset class="form-section active">
+                                    <legend class="form-section__title">School Information</legend>
+                                    
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="school-name" class="form-label required">School Name</label>
+                                            <input type="text" id="school-name" name="school-name" class="form-input" required>
+                                            <div class="form-error" id="school-name-error"></div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="school-type" class="form-label required">School Type</label>
+                                            <select id="school-type" name="school-type" class="form-select" required>
+                                                <option value="">Select School Type</option>
+                                                <option value="government">Government School</option>
+                                                <option value="private">Private School</option>
+                                                <option value="international">International School</option>
+                                                <option value="cbse">CBSE Affiliated</option>
+                                                <option value="matriculation">Matriculation School</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                            <div class="form-error" id="school-type-error"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="school-address" class="form-label required">School Address</label>
+                                        <textarea id="school-address" name="school-address" class="form-textarea" rows="3" required></textarea>
+                                        <div class="form-error" id="school-address-error"></div>
+                                    </div>
+
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="school-city" class="form-label required">City</label>
+                                            <input type="text" id="school-city" name="school-city" class="form-input" required>
+                                            <div class="form-error" id="school-city-error"></div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="school-district" class="form-label required">District</label>
+                                            <select id="school-district" name="school-district" class="form-select" required>
+                                                <option value="">Select District</option>
+                                                <option value="coimbatore">Coimbatore</option>
+                                                <option value="chennai">Chennai</option>
+                                                <option value="madurai">Madurai</option>
+                                                <option value="trichy">Trichy</option>
+                                                <option value="salem">Salem</option>
+                                                <option value="tirunelveli">Tirunelveli</option>
+                                                <option value="erode">Erode</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                            <div class="form-error" id="school-district-error"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-navigation">
+                                        <button type="button" class="btn btn--primary btn-next">Next: Job Details</button>
+                                    </div>
+                                </fieldset>
+
+                                <!-- Job Information -->
+                                <fieldset class="form-section">
+                                    <legend class="form-section__title">Job Information</legend>
+                                    
+                                    <div class="form-group">
+                                        <label for="job-title" class="form-label required">Job Title</label>
+                                        <input type="text" id="job-title" name="job-title" class="form-input" placeholder="e.g., Mathematics Teacher, Science Teacher" required>
+                                        <div class="form-error" id="job-title-error"></div>
+                                    </div>
+                                    
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="job-type" class="form-label required">Job Type</label>
+                                            <select id="job-type" name="job-type" class="form-select" required>
+                                                <option value="">Select Job Type</option>
+                                                <option value="full-time">Full-time</option>
+                                                <option value="part-time">Part-time</option>
+                                                <option value="contract">Contract</option>
+                                                <option value="temporary">Temporary</option>
+                                            </select>
+                                            <div class="form-error" id="job-type-error"></div>
+                                        </div>                                 
+                                        
+                                        <div class="form-group">
+                                            <label for="subject" class="form-label required">Subject</label>
+                                            <select id="subject" name="subject" class="form-select" required>
+                                                <option value="">Select Subject</option>
+                                                <option value="mathematics">Mathematics</option>
+                                                <option value="science">Science</option>
+                                                <option value="english">English</option>
+                                                <option value="tamil">Tamil</option>
+                                                <option value="social-science">Social Science</option>
+                                                <option value="computer-science">Computer Science</option>
+                                                <option value="physical-education">Physical Education</option>
+                                                <option value="primary">Primary Education</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                            <div class="form-error" id="subject-error"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="grade-level" class="form-label required">Grade Level</label>
+                                            <select id="grade-level" name="grade-level" class="form-select" required>
+                                                <option value="">Select Grade Level</option>
+                                                <option value="primary">Primary (1-5)</option>
+                                                <option value="middle">Middle School (6-8)</option>
+                                                <option value="high">High School (9-10)</option>
+                                                <option value="higher-secondary">Higher Secondary (11-12)</option>
+                                                <option value="multiple">Multiple Levels</option>
+                                            </select>
+                                            <div class="form-error" id="grade-level-error"></div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="experience" class="form-label required">Experience Required</label>
+                                            <select id="experience" name="experience" class="form-select" required>
+                                                <option value="">Select Experience</option>
+                                                <option value="0-1">0-1 years</option>
+                                                <option value="1-3">1-3 years</option>
+                                                <option value="3-5">3-5 years</option>
+                                                <option value="5+">5+ years</option>
+                                                <option value="none">No experience required</option>
+                                            </select>
+                                            <div class="form-error" id="experience-error"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label class="form-label required">Salary Range (Monthly)</label>
+                                        <div class="salary-range-group">
+                                            <div class="form-group">
+                                                <label for="salary-min" class="form-label sr-only">Minimum Salary</label>
+                                                <input type="number" id="salary-min" name="salary-min" class="form-input" placeholder="Min" min="10000" required>
+                                            </div>
+                                            <span class="salary-range-separator">to</span>
+                                            <div class="form-group">
+                                                <label for="salary-max" class="form-label sr-only">Maximum Salary</label>
+                                                <input type="number" id="salary-max" name="salary-max" class="form-input" placeholder="Max" min="10000" required>
+                                            </div>
+                                        </div>
+                                        <div class="form-error" id="salary-error"></div>
+                                    </div>
+                                    
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="vacancies" class="form-label required">Number of Vacancies</label>
+                                            <input type="number" id="vacancies" name="vacancies" class="form-input" min="1" value="1" required>
+                                            <div class="form-error" id="vacancies-error"></div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="application-deadline" class="form-label required">Application Deadline</label>
+                                            <input type="date" id="application-deadline" name="application-deadline" class="form-input" required>
+                                            <div class="form-error" id="application-deadline-error"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-navigation">
+                                        <button type="button" class="btn btn--secondary btn-prev">Previous</button>
+                                        <button type="button" class="btn btn--primary btn-next">Next: Description</button>
+                                    </div>
+                                </fieldset>
+
+                                <!-- Job Description -->
+                                <fieldset class="form-section">
+                                    <legend class="form-section__title">Job Description & Requirements</legend>
+                                    
+                                    <div class="form-group">
+                                        <label for="job-description" class="form-label required">Job Description</label>
+                                        <textarea id="job-description" name="job-description" class="form-textarea" rows="4" placeholder="Describe the role, responsibilities, and what makes your school special..." required></textarea>
+                                        <div class="form-error" id="job-description-error"></div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="requirements" class="form-label required">Requirements & Qualifications</label>
+                                        <textarea id="requirements" name="requirements" class="form-textarea" rows="4" placeholder="List the required qualifications, skills, and experience..." required></textarea>
+                                        <div class="form-help">Separate each requirement with a new line</div>
+                                        <div class="form-error" id="requirements-error"></div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="benefits" class="form-label">Benefits & Perks</label>
+                                        <textarea id="benefits" name="benefits" class="form-textarea" rows="3" placeholder="List any benefits, perks, or additional information..."></textarea>
+                                        <div class="form-help">Separate each benefit with a new line</div>
+                                    </div>
+
+                                    <div class="form-navigation">
+                                        <button type="button" class="btn btn--secondary btn-prev">Previous</button>
+                                        <button type="button" class="btn btn--primary btn-next">Next: Contact Info</button>
+                                    </div>
+                                </fieldset>
+
+                                <!-- Contact Information -->
+                                <fieldset class="form-section">
+                                    <legend class="form-section__title">Contact Information</legend>
+                                    
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="contact-name" class="form-label required">Contact Person Name</label>
+                                            <input type="text" id="contact-name" name="contact-name" class="form-input" required>
+                                            <div class="form-error" id="contact-name-error"></div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="contact-position" class="form-label required">Position</label>
+                                            <input type="text" id="contact-position" name="contact-position" class="form-input" placeholder="e.g., Principal, HR Manager" required>
+                                            <div class="form-error" id="contact-position-error"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label for="contact-email" class="form-label required">Email Address</label>
+                                            <input type="email" id="contact-email" name="contact-email" class="form-input" required>
+                                            <div class="form-error" id="contact-email-error"></div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="contact-phone" class="form-label required">Phone Number</label>
+                                            <input type="tel" id="contact-phone" name="contact-phone" class="form-input" required>
+                                            <div class="form-error" id="contact-phone-error"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-navigation">
+                                        <button type="button" class="btn btn--secondary btn-prev">Previous</button>
+                                        <button type="button" class="btn btn--primary btn-next">Review & Submit</button>
+                                    </div>
+                                </fieldset>
+
+                                <!-- Review and Submit Section -->
+                                <fieldset class="form-section">
+                                    <legend class="form-section__title">Review & Submit</legend>
+                                    
+                                    <div class="form-review">
+                                        <h4>Please review your information before submitting:</h4>
+                                        
+                                        <div class="review-item">
+                                            <div class="review-item__label">School Information</div>
+                                            <div class="review-item__value" id="review-school"></div>
+                                        </div>
+                                        
+                                        <div class="review-item">
+                                            <div class="review-item__label">Job Details</div>
+                                            <div class="review-item__value" id="review-job"></div>
+                                        </div>
+                                        
+                                        <div class="review-item">
+                                            <div class="review-item__label">Job Description</div>
+                                            <div class="review-item__value" id="review-description"></div>
+                                        </div>
+                                        
+                                        <div class="review-item">
+                                            <div class="review-item__label">Contact Information</div>
+                                            <div class="review-item__value" id="review-contact"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <div class="checkbox-group">
+                                            <input type="checkbox" id="terms-agreement" name="terms-agreement" class="checkbox-input" required>
+                                            <label for="terms-agreement" class="checkbox-label">
+                                                I agree to the <a href="#" class="link">Terms of Service</a> and <a href="#" class="link">Privacy Policy</a>. I confirm that this job posting is legitimate and I have the authority to post it. *
+                                            </label>
+                                        </div>
+                                        <div class="form-error" id="terms-agreement-error"></div>
+                                    </div>
+                                    
+                                    <div class="form-navigation">
+                                        <button type="button" class="btn btn--secondary btn-prev">Previous</button>
+                                        <button type="submit" class="btn btn--primary btn--large" id="submit-job">
+                                            <span class="btn__text">Post Job</span>
+                                            <div class="btn__loading" style="display: none;">
+                                                <svg class="spinner" width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round">
+                                                        <animateTransform attributeName="transform" type="rotate" dur="1s" from="0 12 12" to="360 12 12" repeatCount="indefinite"/>
+                                                    </circle>
+                                                </svg>
+                                                Posting...
+                                            </div>
+                                        </button>
+                                    </div>
+                                </fieldset>                     
+                            </form>
+                        </div>
+                    </main>
+
+                    <!-- Sidebar -->
+                    <aside class="post-job-sidebar">
+                        <!-- Tips Card -->
+                        <div class="sidebar-card">
+                            <h3 class="sidebar-card__title">Posting Tips</h3>
+                            <div class="tips-list">
+                                <div class="tip">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 22C17.5228 22 22 16.9706 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9.09 9C9.3251 8.33167 9.78915 7.76811 10.4 7.40913C11.0108 7.05016 11.7289 6.91894 12.4272 7.03871C13.1255 7.15849 13.7588 7.52152 14.2151 8.06353C14.6713 8.60553 14.9211 9.29152 14.92 10C14.92 12 11.92 13 11.92 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M12 17H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <div class="tip__content">
+                                        <h4>Be Specific</h4>
+                                        <p>Clearly describe the role, requirements, and what makes your school unique.</p>
+                                    </div>
+                                </div>
+                                <div class="tip">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 22C17.5228 22 22 16.9706 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9.09 9C9.3251 8.33167 9.78915 7.76811 10.4 7.40913C11.0108 7.05016 11.7289 6.91894 12.4272 7.03871C13.1255 7.15849 13.7588 7.52152 14.2151 8.06353C14.6713 8.60553 14.9211 9.29152 14.92 10C14.92 12 11.92 13 11.92 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M12 17H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <div class="tip__content">
+                                        <h4>Include Salary</h4>
+                                        <p>Jobs with salary information receive 3x more applications.</p>
+                                    </div>
+                                </div>
+                                <div class="tip">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 22C17.5228 22 22 16.9706 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9.09 9C9.3251 8.33167 9.78915 7.76811 10.4 7.40913C11.0108 7.05016 11.7289 6.91894 12.4272 7.03871C13.1255 7.15849 13.7588 7.52152 14.2151 8.06353C14.6713 8.60553 14.9211 9.29152 14.92 10C14.92 12 11.92 13 11.92 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M12 17H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <div class="tip__content">
+                                        <h4>Highlight Benefits</h4>
+                                        <p>Mention professional development opportunities and school culture.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Support Card -->
+                        <div class="sidebar-card">
+                            <h3 class="sidebar-card__title">Need Help?</h3>
+                            <div class="support-info">
+                                <p>Our team is here to help you find the perfect teacher for your school.</p>
+                                <div class="support-contact">
+                                    <div class="support-item">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                        <span>hello@eduhire.com</span>
+                                    </div>
+                                    <div class="support-item">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22 16.92V19.92C22 20.52 21.53 20.99 20.96 21.08C20.52 21.15 20.07 21.19 19.62 21.19C10.31 21.19 2.75 13.63 2.75 4.32C2.75 3.87 2.79 3.42 2.86 2.98C2.95 2.41 3.42 1.94 4.02 1.94H7.02C7.56 1.94 8.03 2.33 8.11 2.86C8.18 3.29 8.22 3.73 8.22 4.17C8.22 8.63 11.69 12.1 16.15 12.1C16.59 12.1 17.03 12.14 17.46 12.21C17.99 12.29 18.38 12.76 18.38 13.3V16.3C18.38 16.9 17.91 17.37 17.32 17.46C16.88 17.53 16.43 17.57 15.98 17.57C15.09 17.57 14.21 17.44 13.36 17.19C13.1 17.11 12.82 17.18 12.62 17.37L11.15 18.84C9.46 17.75 8.09 16.38 7 14.69L8.47 13.22C8.66 13.02 8.73 12.74 8.65 12.48C8.4 11.63 8.27 10.75 8.27 9.86C8.27 9.41 8.31 8.96 8.38 8.52C8.47 7.93 8.94 7.46 9.54 7.46H12.54C13.08 7.46 13.55 7.85 13.63 8.38C13.7 8.81 13.74 9.25 13.74 9.69C13.74 14.15 17.21 17.62 21.67 17.62C22.11 17.62 22.55 17.58 22.98 17.51C23.51 17.43 23.9 16.96 23.9 16.42L22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                        <span>+91 98765 43210</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Modal -->
+        <div class="modal" id="success-modal" aria-hidden="true">
+            <div class="modal__overlay">
+                <div class="modal__content" role="dialog" aria-labelledby="modal-title">
+                    <div class="modal__header">
+                        <h2 id="modal-title" class="modal__title">Job Posted Successfully!</h2>
+                        <button class="modal__close" id="modal-close" aria-label="Close modal">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal__body">
+                        <div class="success-message">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <h3>Your job has been posted!</h3>
+                            <p>Your teaching position is now live on EduHire and visible to qualified teachers across Tamil Nadu.</p>
+                            <div class="success-actions">
+                                <a href="jobs.html" class="btn btn--primary">View Job Listing</a>
+                                <a href="post-job.html" class="btn btn--secondary">Post Another Job</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+   
+    <!-- Footer -->
+    <div data-include="partials/footer.html"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+/* Dark Mode Styles - Enhanced with Semantic Variables */
+
+/* Dark Mode Specific Styles */
+[data-theme="dark"] .header { background: rgba(17, 24, 39, 0.95); border-bottom-color: rgba(255, 255, 255, 0.08); }
+
+[data-theme="dark"] .header--scrolled { background: rgba(17, 24, 39, 0.98); }
+
+[data-theme="dark"] .header__logo-text { color: var(--color-white); }
+
+[data-theme="dark"] .header__nav-link { color: var(--color-gray-300); }
+
+[data-theme="dark"] .header__nav-link:hover,
+[data-theme="dark"] .header__nav-link--active { color: var(--color-primary-light); }
+
+[data-theme="dark"] .header__theme-toggle { background: var(--color-gray-700); color: var(--color-gray-300); }
+
+[data-theme="dark"] .header__theme-toggle:hover { background: var(--color-primary); color: var(--color-white); }
+
+[data-theme="dark"] .theme-sun { opacity: 0; }
+
+[data-theme="dark"] .theme-moon { opacity: 1; }
+
+/* Form Elements in Dark Mode */
+[data-theme="dark"] .form__input,
+[data-theme="dark"] .form__select,
+[data-theme="dark"] .form__textarea { background: var(--color-gray-800); border-color: var(--color-gray-600); color: var(--color-gray-100); }
+
+[data-theme="dark"] .form__input:focus,
+[data-theme="dark"] .form__select:focus,
+[data-theme="dark"] .form__textarea:focus { border-color: var(--color-primary-light); box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1); }
+
+[data-theme="dark"] .search-bar__input-group { background: rgba(17, 24, 39, 0.85); border-color: rgba(255, 255, 255, 0.1); }
+
+[data-theme="dark"] .search-bar__input { color: var(--color-gray-100); }
+
+[data-theme="dark"] .search-bar__input::placeholder { color: var(--color-gray-400); }
+
+/* Card Components in Dark Mode */
+[data-theme="dark"] .job-card__detail { background: var(--color-gray-700); color: var(--color-gray-300); }
+
+[data-theme="dark"] .job-meta__item:not(.job-type):not(.job-salary):not(.job-experience) { background: var(--color-gray-700); }
+
+[data-theme="dark"] .similar-job__meta span { background: var(--color-gray-700); }
+
+/* Navigation in Dark Mode */
+[data-theme="dark"] .breadcrumb__link { color: var(--color-gray-400); }
+
+[data-theme="dark"] .breadcrumb__link:hover { color: var(--color-primary-light); }
+
+[data-theme="dark"] .breadcrumb__current { color: var(--color-gray-200); }
+
+/* Footer in Dark Mode */
+[data-theme="dark"] .footer { background-color: var(--color-black); }
+
+[data-theme="dark"] .footer__social-link { background-color: var(--color-gray-800); }
+
+[data-theme="dark"] .footer__social-link:hover { background-color: var(--color-primary); }
+
+/* Modal and Toast in Dark Mode */
+[data-theme="dark"] .modal__close:hover { background: var(--color-gray-700); }
+
+[data-theme="dark"] .toast { background: var(--color-gray-800); }
+
+[data-theme="dark"] .toast__close:hover { background: var(--color-gray-700); }
+
+/* Pagination in Dark Mode */
+[data-theme="dark"] .pagination__button,
+[data-theme="dark"] .pagination__page { background: var(--color-gray-800); border-color: var(--color-gray-600); color: var(--color-gray-300); }
+
+[data-theme="dark"] .pagination__button:hover:not(:disabled),
+[data-theme="dark"] .pagination__page:hover { border-color: var(--color-primary-light); color: var(--color-primary-light); }
+
+[data-theme="dark"] .pagination__page--active { background: var(--color-primary); border-color: var(--color-primary); }
+
+/* Filter Components in Dark Mode */
+[data-theme="dark"] .filter-group__select { background: var(--color-gray-800); border-color: var(--color-gray-600); color: var(--color-gray-100); }
+
+[data-theme="dark"] .jobs-filters__clear { color: var(--color-primary-light); }
+
+[data-theme="dark"] .jobs-filters__clear:hover { color: var(--color-primary); }
+
+/* Progress Steps in Dark Mode */
+[data-theme="dark"] .form-progress::before { background: var(--color-gray-700); }
+
+[data-theme="dark"] .progress-step__indicator { background: var(--color-gray-800); border-color: var(--color-gray-600); }
+
+/* Dark Mode Mobile Adjustments */
+@media (max-width: 768px) {
+  [data-theme="dark"] .header__nav { background: var(--color-gray-900); border-top-color: var(--color-gray-700); }
+}
+
+/* Print Override for Dark Mode */
+@media print {
+  [data-theme="dark"] { --color-background: white !important; --color-text: black !important; --color-text-light: var(--color-gray-400) !important; }
+  
+  [data-theme="dark"] .job-card,
+  [data-theme="dark"] .feature,
+  [data-theme="dark"] .step { background: white !important; color: black !important; }
+}

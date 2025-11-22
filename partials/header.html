@@ -1,0 +1,66 @@
+<!-- Header (partial) -->
+<header class="header" id="header">
+  <!-- ✅ Skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <div class="container">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <div class="header__logo-mark">EH</div>
+        <span class="header__logo-text">EduHire</span>
+      </a>
+      
+      <nav class="header__nav" id="header-nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link">
+              <span class="nav-link__text">Home</span>
+              <span class="nav-link__underline"></span>
+            </a>
+          </li>
+          <li class="header__nav-item">
+            <a href="jobs.html" class="header__nav-link">
+              <span class="nav-link__text">Find Jobs</span>
+              <span class="nav-link__underline"></span>
+            </a>
+          </li>
+          <li class="header__nav-item">
+            <a href="post-job.html" class="header__nav-link">
+              <span class="nav-link__text">Post a Job</span>
+              <span class="nav-link__underline"></span>
+            </a>
+          </li>
+
+          <!-- 🔧 FIXED: removed leading slash and explicitly point to index.html -->
+          <li class="header__nav-item">
+            <a href="index.html#about" class="header__nav-link">
+              <span class="nav-link__text">About Us</span>
+              <span class="nav-link__underline"></span>
+            </a>
+          </li>
+          <li class="header__nav-item">
+            <a href="index.html#contact" class="header__nav-link">
+              <span class="nav-link__text">Contact</span>
+              <span class="nav-link__underline"></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      
+      <div class="header__actions">
+        <button class="header__theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <span class="header__theme-icon">
+            <span class="theme-sun">☀️</span>
+            <span class="theme-moon">🌙</span>
+          </span>
+        </button>
+       
+        <button class="header__hamburger" id="hamburger" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

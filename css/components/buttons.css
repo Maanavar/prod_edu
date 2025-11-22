@@ -1,0 +1,101 @@
+/* Buttons - Enhanced 2025 with Modern Interactions */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+  background: transparent;
+  color: var(--color-text);
+  position: relative;
+  overflow: hidden;
+  transform: translateY(0);
+  box-shadow: var(--shadow-soft);
+  gap: var(--space-2);
+  min-height: 44px;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.btn:hover::before { left: 100%; }
+
+.btn:hover,
+.btn:focus-visible { transform: translateY(-2px) scale(1.02); box-shadow: var(--shadow-medium); }
+
+.btn:active { transform: translateY(0) scale(0.98); box-shadow: var(--shadow-soft); }
+
+.btn:focus { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+
+/* Button Variants */
+
+/* Primary (Next / Submit) */
+.btn--primary { background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); color: var(--color-white); border-color: var(--color-primary); }
+
+.btn--primary:hover { background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary)); border-color: var(--color-primary-light); color: var(--color-white); }
+
+/* Secondary = "Previous" style (light, outlined) */
+.btn--secondary { background-color: var(--color-white); color: var(--color-gray-700); border-color: var(--color-gray-300); }
+
+.btn--secondary:hover { background-color: var(--color-gray-50); border-color: var(--color-gray-400); color: var(--color-gray-900); }
+
+/* Accent */
+.btn--accent { background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark)); color: var(--color-gray-800); border-color: var(--color-accent); }
+
+.btn--accent:hover { background: linear-gradient(135deg, var(--color-accent-light), var(--color-accent)); border-color: var(--color-accent-light); color: var(--color-gray-800); }
+
+/* Success */
+.btn--success { background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-dark)); color: var(--color-white); border-color: var(--color-secondary); }
+
+.btn--success:hover { background: linear-gradient(135deg, var(--color-secondary-light), var(--color-secondary)); border-color: var(--color-secondary-light); }
+
+/* Glass Morphism Button */
+.btn--glass { background: var(--glass-bg); backdrop-filter: var(--backdrop-blur); border: 1px solid var(--glass-border); color: var(--color-text); box-shadow: var(--glass-shadow); }
+
+.btn--glass:hover { background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(25px); }
+
+/* Button Sizes */
+.btn--large { padding: var(--space-4) var(--space-8); font-size: var(--font-size-lg); min-height: 52px; border-radius: var(--radius-xl); }
+
+.btn--small { padding: var(--space-2) var(--space-4); font-size: var(--font-size-sm); min-height: 36px; border-radius: var(--radius); }
+
+.btn--full { width: 100%; }
+
+/* Text button */
+.btn--text { background: none; border: none; color: var(--color-text); text-decoration: underline; padding: var(--space-2); box-shadow: none; min-height: auto; }
+
+.btn--text:hover { color: var(--color-primary); background: none; transform: none; box-shadow: none; }
+
+/* Outline button (generic outline variant if needed) */
+.btn--outline { background: transparent; border: 2px solid currentColor; }
+
+/* Disabled */
+.btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none !important; }
+
+.btn:disabled:hover { transform: none !important; box-shadow: var(--shadow-soft) !important; }
